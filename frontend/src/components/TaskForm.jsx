@@ -51,7 +51,7 @@ export default function TaskForm({ editing, onSave, onCancel }) {
 
       <label>
         Title
-        <input name="title" value={values.title} onChange={change} placeholder="e.g. Finish lab report" />
+        <input name="title" maxLength={100} value={values.title} onChange={change} placeholder="e.g. Finish lab report" />
         {errors.title && <small className="field-error">{errors.title}</small>}
       </label>
 
