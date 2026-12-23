@@ -22,3 +22,6 @@ app.use(notFound);
 app.use(errorHandler);
 
 app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`));
+
+// Exported so Vercel can run the app as a function
+module.exports = app;
