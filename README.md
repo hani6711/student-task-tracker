@@ -2,7 +2,10 @@
 
 Full-stack CRUD app: React (Vite) frontend, Node.js + Express REST API, Supabase (PostgreSQL) database, hosted on Vercel.
 
-**Student:** Umme Hani, Roll No. 016
+**Student:** Umme Hani, Roll No. 016, Section 4CS
+
+- Live app: https://umme-hani-task-tracker.vercel.app
+- Live API: https://student-task-tracker-api.vercel.app/api/tasks
 
 ## Features
 - Add, view, edit and delete tasks (with a delete confirmation)
