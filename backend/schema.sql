@@ -11,6 +11,7 @@ create table if not exists public.tasks (
 
 -- Row Level Security stays on; this policy lets the backend (publishable key) manage tasks
 alter table public.tasks enable row level security;
+grant select, insert, update, delete on public.tasks to anon;
 
 drop policy if exists "api can manage tasks" on public.tasks;
 create policy "api can manage tasks" on public.tasks
